@@ -9,6 +9,7 @@ One-sample Mendelian randomization (MR) / instrumental variable (IV) analyses in
 ## Latest updates
 
 * November 2026:
+  - With thanks to Prof. Kit Baum **ivonesamplemr** is now available on SSC
   - New `ivfsw` postestimation command, which calculates the Sanderson and Windmeijer (2016) conditional F-statistics after `ivregress` or `ivreg2`
   - New `estmethod()` option for `ivmsmm`, which adds the `gmm`, `tsls`, and `tslsalt` estimation methods of the multiplicative structural mean model. The default, `estmethod(gmmalt)`, is the previous behaviour, i.e. a wrapper to `ivpoisson`. These are the same methods, giving the same estimates, as the `msmm()` function in the R package [OneSampleMR](https://CRAN.R-project.org/package=OneSampleMR)
 * October 2026:
@@ -64,7 +65,14 @@ The `ivtsps` and `ivtsri` commands implement the following link functions for th
 
 **ivonesamplemr** requires Stata 13 or later (`ivmsmm` uses `ivpoisson`, which was introduced in Stata 13; the other commands use `gmm`, which was introduced in Stata 11). The certification scripts are run under Stata 17 and later.
 
-Install the **ivonesamplemr** package within Stata using
+Install the **ivonesamplemr** package within Stata from the SSC archive using
+
+```stata
+ssc install ivonesamplemr
+```
+
+or for the very latest version install from the GitHub repo
+
 ``` stata
 net install github, from("https://haghish.github.io/github/")
 github install remlapmot/ivonesamplemr
